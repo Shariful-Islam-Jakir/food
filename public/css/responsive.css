@@ -1,0 +1,14 @@
+@media(max-width:991px){
+    .header-menu{
+        display: none;
+    }
+    .header-menu-bars{
+        display: block;
+        text-align: right;
+    }
+    .header-menu-bars i{
+        font-size: 25px;
+        color: #fff;
+    }
+
+}
